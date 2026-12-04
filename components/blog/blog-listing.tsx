@@ -14,6 +14,20 @@ import {
 
 const blogPosts = [
   {
+    id: 25,
+    slug: "raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops",
+    title:
+      "Raghurajpur Heritage Village: A Complete Travel Guide to Pattachitra Art, Gotipua Dance & Artisan Workshops",
+    excerpt:
+      "Just 11-14 kms from Puri, Raghurajpur Heritage Village offers a closer look at Odisha's traditional art and culture. Known for its Pattachitra paintings, palm leaf engravings, wooden crafts and Gotipua dance, the village is a destination where artistic traditions continue through generations of artisan families...",
+    author: "Vikram Singh",
+    date: "December 4, 2026",
+    category: "Heritage",
+    image: "/assets/blog/raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops.jpg",
+    readTime: "7 min",
+    featured: true,
+  },
+  {
     id: 24,
     slug: "cyclone-alert-in-puri-what-travellers-should-know-before-planning-their-visit",
     title:

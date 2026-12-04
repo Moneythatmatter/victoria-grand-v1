@@ -11,6 +11,109 @@ import {
 import { MAHAPRASAD_IMAGE, JAGANNATH_TEMPLE_IMAGE } from "@/lib/heritage-images";
 
 const blogPostsData: Record<string, any> = {
+  "raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops": {
+    title:
+      "Raghurajpur Heritage Village: A Complete Travel Guide to Pattachitra Art, Gotipua Dance & Artisan Workshops",
+    author: "Vikram Singh",
+    authorRole: "Hospitality & Travel Specialist",
+    authorImage:
+      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200",
+    date: "December 4, 2026",
+    readTime: "7 min",
+    category: "Heritage",
+    image: "/assets/blog/raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops.jpg",
+    excerpt:
+      "Just 11-14 kms from Puri, Raghurajpur Heritage Village offers a closer look at Odisha's traditional art and culture. Known for its Pattachitra paintings, palm leaf engravings, wooden crafts and Gotipua dance, the village is a destination where artistic traditions continue through generations of artisan families.",
+    content: `
+      <p>Just 11-14 kms from Puri, Raghurajpur Heritage Village offers a closer look at Odisha's traditional art and culture. Known for its Pattachitra paintings, palm leaf engravings, wooden crafts and Gotipua dance, the village is a destination where artistic traditions continue through generations of artisan families.</p>
+      <p>For travellers exploring Puri, a visit to Raghurajpur adds something different to the usual temple and beach itinerary. You can walk through painted village lanes, watch artisans at work, discover traditional handicrafts and learn about the stories behind their creations.</p>
+      <p>This Raghurajpur Heritage Village travel guide near Puri covers the main attractions, craft experiences, travel information and practical tips for planning your visit.</p>
+
+      <h2>Why Is Raghurajpur Heritage Village Famous?</h2>
+      <p>Raghurajpur is recognised as <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">India's first heritage crafts village</a>. Located in Puri district, it is known for its concentration of traditional artisan families and its distinctive artistic environment.</p>
+      <p>Almost every household is associated with a traditional craft. The village is particularly famous for <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Pattachitra painting</a>, but its heritage also includes palm leaf engraving, wooden toys, stone carving, masks and other <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Odisha handicrafts</a>.</p>
+      <p>Raghurajpur is equally significant for its connection with performing arts. It is the birthplace of celebrated Odissi dancer Guru Kelucharan Mohapatra and <a href="https://www.hotelvictoriagrand.com/" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Gotipua dance</a> exponent Guru Maguni Charan Das.</p>
+      <p>This combination of visual art, dance and traditional village life makes Raghurajpur one of the most distinctive <a href="https://www.hotelvictoriagrand.com/about" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">heritage villages to visit near Puri</a>.</p>
+
+      <h2>1. Discover the Art of Pattachitra Painting</h2>
+      <p>Pattachitra is the art form most closely associated with Raghurajpur. The name comes from <em>patta</em>, meaning cloth or canvas, and <em>chitra</em>, meaning picture.</p>
+      <p>Traditional <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Pattachitra paintings</a> are created on specially prepared cloth surfaces. Artists use detailed linework, decorative borders and carefully arranged figures to depict mythological stories, religious themes and episodes from the lives of Hindu deities.</p>
+      <p>Themes associated with Shri Jagannath, Balabhadra and Devi Subhadra are particularly familiar in Odisha's Pattachitra tradition.</p>
+      <p>What makes this art distinctive is its storytelling. A single painting can contain several figures and scenes, arranged to communicate a complete narrative.</p>
+      <p>While visiting, take time to observe the process rather than looking only at finished artwork. You may see artists sketching figures, developing intricate borders or adding fine details. Ask about the preparation of the canvas, the colours used and the story behind a particular painting.</p>
+
+      <h2>2. Explore Traditional Crafts and Artisan Workshops</h2>
+      <p>Pattachitra is only one part of Raghurajpur's artistic identity. Walking through the village introduces visitors to several other forms of <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">traditional Odisha art</a>.</p>
+      <p>Look out for:</p>
+      <ul class="space-y-2 my-4">
+        <li><strong>Palm leaf engraving:</strong> Known as Tala Pattachitra, this craft involves engraving illustrations and patterns on dried palm leaves, often depicting mythological stories.</li>
+        <li><strong>Wooden toys and carvings:</strong> Handcrafted figures and decorative objects made using traditional techniques.</li>
+        <li><strong>Paper-mâché masks:</strong> Colourful masks and toys associated with folk traditions.</li>
+        <li><strong>Stone carving:</strong> Decorative and sculptural objects shaped by skilled artisans.</li>
+        <li><strong>Tussar paintings:</strong> Artwork created on silk fabric, combining textile and painting traditions.</li>
+      </ul>
+      <p>One of the <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">best things to do in Raghurajpur Heritage Village</a> is to spend time observing the artisans. Some may be willing to explain their techniques or demonstrate parts of the process. Hands-on workshops, however, are not guaranteed to be available every day, so enquire in advance if you want to participate.</p>
+
+      <h2>3. Experience the Tradition of Gotipua Dance</h2>
+      <p>Raghurajpur's cultural heritage extends beyond <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">paintings and handicrafts</a>. The village is also associated with Gotipua, a traditional dance form considered an important precursor to Odissi.</p>
+      <p>Gotipua is traditionally performed by young male dancers dressed in elaborate costumes. The performances combine expressive gestures, rhythmic footwork, devotional themes and physically demanding movements.</p>
+      <p>The tradition has played an important role in Odisha's dance history. Guru Kelucharan Mohapatra, one of the most respected figures in Odissi, received early training in the Gotipua tradition.</p>
+      <p>Visitors interested in this performing art can enquire locally about dance institutions, rehearsals or scheduled cultural performances. However, Gotipua shows are not necessarily held for visitors every day. Confirm availability before planning your trip around a performance.</p>
+
+      <h2>4. Walk Through the Painted Village Lanes</h2>
+      <p>The village itself is an attraction. Its painted houses, traditional motifs and narrow lanes create the feeling of an open-air gallery.</p>
+      <p>As you walk through Raghurajpur, notice the murals on house walls, the artwork around doorways and the decorative details inspired by Odisha's mythology and folk traditions. The surrounding greenery and traditional homes add to its rural character.</p>
+      <p>Take your time exploring rather than rushing between shops. You may discover interesting artwork and meet artisans while walking through the village.</p>
+      <p>Remember that these are people's homes and working spaces. Ask permission before photographing artisans, their families or their work areas.</p>
+
+      <h2>5. Where to Buy Authentic Pattachitra Paintings</h2>
+      <p>Buying directly from an artisan is a meaningful way to support traditional craft communities. It also gives you an opportunity to understand the skill and time involved in creating each piece.</p>
+      <p>Before purchasing, ask about the artist, materials, canvas preparation and story represented in the painting. Prices vary depending on the size, detailing, materials and effort involved, so compare the work rather than judging it only by dimensions.</p>
+      <p>If you are buying a larger artwork, ask about safe packaging for travel. Whether you choose a small souvenir or a detailed painting, purchasing directly from the creator helps support the people preserving Odisha's traditional art.</p>
+
+      <h2>How to Reach Raghurajpur Heritage Village from Puri</h2>
+      <p>Raghurajpur is approximately 11-14 km from Puri and is easily accessible by road.</p>
+      <ul class="space-y-2 my-4">
+        <li><strong>By car or taxi:</strong> A private cab is a convenient option, allowing you to explore the village at your own pace.</li>
+        <li><strong>By auto-rickshaw:</strong> Local auto-rickshaws may be available. Confirm the fare and return arrangements before starting.</li>
+        <li><strong>From Bhubaneswar:</strong> Visitors can travel by road towards Puri and include Raghurajpur in a wider sightseeing itinerary.</li>
+      </ul>
+      <p>Puri Railway Station is the nearest major railway station. Visitors arriving by air can use Biju Patnaik International Airport in Bhubaneswar. Travel time varies depending on the starting point and road conditions.</p>
+
+      <h2>Best Time to Visit Raghurajpur</h2>
+      <p>October to March is generally a comfortable period for <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Raghurajpur tourism</a>, as the weather is more suitable for walking through the village and exploring its outdoor spaces.</p>
+      <p>Morning visits are a good choice if you want to observe artisans and explore without rushing. Winter is particularly pleasant for combining the village with other Puri tourist places.</p>
+      <p>Artisans continue their work throughout the year, but individual demonstrations and cultural performances may vary. Make enquiries in advance if a particular workshop or Gotipua experience is important to your visit.</p>
+
+      <h2>Plan a One-Day Cultural Trip from Puri</h2>
+      <p>Raghurajpur can be explored as a half-day excursion, leaving time for other <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Puri sightseeing</a> experiences.</p>
+      <p>A simple itinerary could include:</p>
+      <ul class="space-y-2 my-4">
+        <li><strong>Morning:</strong> Travel from Puri and walk through Raghurajpur's painted lanes.</li>
+        <li><strong>Late morning:</strong> Visit artisan homes, observe Pattachitra painting and explore other traditional crafts.</li>
+        <li><strong>Afternoon:</strong> Have lunch and return to Puri. Continue with a visit to Puri Beach or another local attraction if time permits.</li>
+      </ul>
+      <p>If you want to spend more time with artisans, allow additional hours rather than trying to fit too many destinations into one day.</p>
+
+      <h2>Make Raghurajpur Part of Your Puri Journey</h2>
+      <p>Puri is known for the spiritual significance of <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Shree Jagannath Temple</a> and the charm of its coastline. But its cultural experiences extend well beyond the city.</p>
+      <p>A visit to Raghurajpur introduces you to the artists and traditions that help preserve Odisha's cultural identity. It is an opportunity to understand the stories behind the artwork, appreciate traditional craftsmanship and experience a quieter side of the region.</p>
+      <p>After exploring the heritage village, return to a comfortable stay at <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Victoria Grand, Puri</a>. Located approximately 1 km from Shree Jagannath Temple and 500 metres from Puri Beach, the hotel offers 36 rooms, a multi-cuisine restaurant, a swimming pool and banquet facilities.</p>
+      <p>Make your Puri visit about more than the familiar attractions. Discover the art, people and stories that make the region special.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-section space-y-4">
+        <p><strong>1. What is Raghurajpur Heritage Village famous for?</strong><br/>
+        Raghurajpur is famous for Pattachitra paintings, palm leaf engraving, wooden crafts, masks and other traditional Odisha handicrafts. It is also associated with Gotipua dance and its painted village homes.</p>
+
+        <p><strong>2. How far is Raghurajpur from Puri, and how can I reach it?</strong><br/>
+        Raghurajpur is approximately 14 km from Puri. Visitors can reach it by private car, taxi or local transport. Puri Railway Station is the nearest major railway station.</p>
+
+        <p><strong>3. Can visitors watch Pattachitra artists or experience Gotipua dance?</strong><br/>
+        Visitors can meet artisans and, depending on availability, observe traditional craftwork. Gotipua performances and hands-on workshops are not guaranteed daily, so it is best to enquire or make arrangements in advance.</p>
+      </div>
+    `,
+  },
   "cyclone-alert-in-puri-what-travellers-should-know-before-planning-their-visit": {
     title:
       "Cyclone Alert in Puri: What Travellers Should Know Before Planning Their Visit",
