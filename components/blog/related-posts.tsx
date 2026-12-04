@@ -8,6 +8,15 @@ import { MAHAPRASAD_IMAGE, JAGANNATH_TEMPLE_IMAGE } from "@/lib/heritage-images"
 
 const allPosts = [
   {
+    id: 25,
+    slug: "raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops",
+    title:
+      "Raghurajpur Heritage Village: A Complete Travel Guide to Pattachitra Art, Gotipua Dance & Artisan Workshops",
+    date: "December 4, 2026",
+    category: "Heritage",
+    image: "/assets/blog/raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops.jpg",
+  },
+  {
     id: 24,
     slug: "cyclone-alert-in-puri-what-travellers-should-know-before-planning-their-visit",
     title:
