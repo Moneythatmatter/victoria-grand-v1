@@ -8,6 +8,14 @@ import { MAHAPRASAD_IMAGE, JAGANNATH_TEMPLE_IMAGE } from "@/lib/heritage-images"
 
 const allPosts = [
   {
+    id: 26,
+    slug: "celebrating-new-year-in-puri-best-places-to-visit-and-things-to-do",
+    title: "Celebrating New Year in Puri: Best Places to Visit and Things to Do",
+    date: "December 19, 2026",
+    category: "Travel",
+    image: "/assets/blog/celebrating-new-year-in-puri-best-places-to-visit-and-things-to-do.jpg",
+  },
+  {
     id: 25,
     slug: "raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops",
     title:
