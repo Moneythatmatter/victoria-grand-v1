@@ -14,6 +14,19 @@ import {
 
 const blogPosts = [
   {
+    id: 26,
+    slug: "celebrating-new-year-in-puri-best-places-to-visit-and-things-to-do",
+    title: "Celebrating New Year in Puri: Best Places to Visit and Things to Do",
+    excerpt:
+      "There are many ways to welcome a new year, but spending the first few days of January by the sea has its own charm. In Puri, the sound of waves, the spiritual atmosphere around Shree Jagannath Temple, and the pleasant winter weather come together to create a memorable holiday experience...",
+    author: "Vikram Singh",
+    date: "December 19, 2026",
+    category: "Travel",
+    image: "/assets/blog/celebrating-new-year-in-puri-best-places-to-visit-and-things-to-do.jpg",
+    readTime: "7 min",
+    featured: true,
+  },
+  {
     id: 25,
     slug: "raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops",
     title:

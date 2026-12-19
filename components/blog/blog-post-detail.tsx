@@ -11,6 +11,124 @@ import {
 import { MAHAPRASAD_IMAGE, JAGANNATH_TEMPLE_IMAGE } from "@/lib/heritage-images";
 
 const blogPostsData: Record<string, any> = {
+  "celebrating-new-year-in-puri-best-places-to-visit-and-things-to-do": {
+    title: "Celebrating New Year in Puri: Best Places to Visit and Things to Do",
+    author: "Vikram Singh",
+    authorRole: "Hospitality & Travel Specialist",
+    authorImage:
+      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200",
+    date: "December 19, 2026",
+    readTime: "7 min",
+    category: "Travel",
+    image: "/assets/blog/celebrating-new-year-in-puri-best-places-to-visit-and-things-to-do.jpg",
+    excerpt:
+      "There are many ways to welcome a new year, but spending the first few days of January by the sea has its own charm. In Puri, the sound of waves, the spiritual atmosphere around Shree Jagannath Temple, and the pleasant winter weather come together to create a memorable holiday experience.",
+    content: `
+      <p>There are many ways to welcome a new year, but spending the first few days of January by the sea has its own charm. In Puri, the sound of waves, the spiritual atmosphere around Shree Jagannath Temple, and the pleasant winter weather come together to create a memorable holiday experience.</p>
+      <p>Whether you are planning a family trip, a short coastal getaway, or a New Year vacation with friends, Puri offers more than just a beach celebration. From early-morning walks along the shore to exploring heritage sites and nearby coastal destinations, there is plenty to add to your holiday itinerary.</p>
+      <p>If you are planning <a href="https://www.hotelvictoriagrand.com/" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">New Year in Puri</a>, here are some of the best places to visit and things to do during your stay.</p>
+
+      <h2>Why Visit Puri During the New Year?</h2>
+      <p>Winter is one of the most pleasant times to explore Puri. The months between October and March are generally considered suitable for sightseeing, beach visits and outdoor activities in Odisha. December and January bring a festive atmosphere, with visitors arriving to enjoy the coastline and seek blessings at the famous Jagannath Temple.</p>
+      <p>Unlike destinations known mainly for nightlife, Puri offers a different kind of <a href="https://www.hotelvictoriagrand.com/" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">New Year celebration</a>. You can spend the evening by the beach, enjoy a relaxed dinner, explore the city's cultural attractions, or begin the first morning of the year with a temple visit.</p>
+
+      <h2>Best Places to Visit in Puri During New Year</h2>
+
+      <div class="space-y-6 my-6">
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">1. Shree Jagannath Temple</h3>
+          <p>For many visitors, a trip to Puri is incomplete without visiting Shree Jagannath Temple. Dedicated to Lord Jagannath, the temple is one of India's sacred Char Dham pilgrimage sites and remains at the heart of the city's identity.</p>
+          <p class="mt-2">Visiting the temple during the New Year period is a meaningful way to begin the year with prayers and blessings. However, it is also one of the busiest times for darshan. Plan your visit with enough time, check the latest temple arrangements, and follow the entry guidelines issued by the administration.</p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">2. Puri Beach and Golden Beach</h3>
+          <p>A beach visit is one of the simplest and most enjoyable <a href="https://www.hotelvictoriagrand.com/about" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">things to do in Puri</a> during winter. Puri Beach is popular for its lively atmosphere, local food stalls, beachside activities and views of the Bay of Bengal.</p>
+          <p class="mt-2">For a more organised beach experience, visit Golden Beach, the Blue Flag-certified stretch of Puri's coastline. You can take a morning walk, enjoy the sea breeze, watch the changing colours of the sky, or spend some quiet time by the shore.</p>
+          <p class="mt-2">During New Year, the beach attracts large crowds, especially around the evening and on 1 January. If you are travelling with children, stay in designated safe areas and follow lifeguard instructions. Avoid entering the sea when conditions are rough or swimming is restricted.</p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">3. Swargadwar Beach and Local Market</h3>
+          <p>Swargadwar is among Puri's well-known coastal areas. The beach and surrounding market remain busy with visitors, especially during the holiday season.</p>
+          <p class="mt-2">You can explore the nearby shops for souvenirs, religious items, local snacks and traditional handicrafts. It is also a good place to experience the everyday energy of Puri beyond its major tourist attractions.</p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">4. Gundicha Temple</h3>
+          <p>Located along the Grand Road, Gundicha Temple holds an important place in the traditions of Lord Jagannath. It is closely associated with the annual Rath Yatra, when the deities are taken from the main temple to Gundicha Temple.</p>
+          <p class="mt-2">Even outside the festival, the temple is worth including in a cultural and spiritual <a href="https://www.hotelvictoriagrand.com/heritage" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Puri sightseeing</a> itinerary. Its significance adds another dimension to understanding the city's religious traditions.</p>
+        </div>
+      </div>
+
+      <h2>Things to Do in Puri on New Year's Eve</h2>
+      <p>You do not need a packed schedule to enjoy New Year's Eve in Puri. A few simple experiences can make the evening memorable.</p>
+      <ul class="space-y-2 my-4">
+        <li><strong>Watch the sunset by the sea:</strong> Find a comfortable spot along the coastline and enjoy the changing colours of the evening sky.</li>
+        <li><strong>Enjoy a relaxed beach walk:</strong> Spend time along the shore, take photographs and enjoy the coastal atmosphere.</li>
+        <li><strong>Explore local food:</strong> Try Odia favourites and local snacks while exploring the city's food spots.</li>
+        <li><strong>Plan a special dinner:</strong> Choose a restaurant or hotel dining experience for a relaxed evening with family and friends.</li>
+        <li><strong>Welcome midnight at your stay:</strong> If your accommodation has a New Year programme, check its arrangements in advance rather than assuming there will be public celebrations everywhere.</li>
+      </ul>
+      <p>For families, a quiet dinner and a comfortable evening can be just as enjoyable as a crowded celebration. If you are visiting the beach at night, keep children close and follow local safety instructions.</p>
+
+      <h2>Places to Explore Near Puri During New Year</h2>
+      <p>If you have an extra day or two, extend your <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Puri holiday</a> with a visit to some of the nearby attractions.</p>
+
+      <div class="space-y-6 my-6">
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">1. Konark Sun Temple and Chandrabhaga Beach</h3>
+          <p>The Konark Sun Temple is one of Odisha's most remarkable heritage landmarks and a UNESCO World Heritage Site. Designed in the form of a giant chariot dedicated to the Sun God, its stone architecture and intricate sculptures make it an important stop for history and architecture enthusiasts.</p>
+          <p class="mt-2">After exploring the temple, you can visit Chandrabhaga Beach, known for its coastal landscape and scenic surroundings. Together, these destinations make a rewarding day trip from Puri.</p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">2. Raghurajpur Heritage Crafts Village</h3>
+          <p>For a closer look at Odisha's artistic traditions, visit Raghurajpur. This heritage village is known for Pattachitra paintings, palm-leaf engravings, traditional woodwork and other handicrafts.</p>
+          <p class="mt-2">You can watch artisans at work, explore their creations and learn about the craft traditions passed down through generations. It is a meaningful cultural experience, especially for visitors interested in local art.</p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-olive-dark mb-2">3. Satapada, Chilika Lake</h3>
+          <p>If you prefer nature and quieter surroundings, consider a trip to Satapada on Chilika Lake. The area is known for its scenic lagoon views, migratory birds and opportunities for boating. Irrawaddy dolphin sightings are also associated with this part of Chilika, although sightings are never guaranteed.</p>
+          <p class="mt-2">It is a good option for families and nature lovers looking to add something different to their New Year itinerary.</p>
+        </div>
+      </div>
+
+      <h2>How to Plan a New Year Vacation in Puri with Family</h2>
+      <p>A little planning can make your holiday more comfortable, particularly because the New Year period is a busy travel season.</p>
+      <ul class="space-y-2 my-4">
+        <li><strong>Book your stay early:</strong> Hotels in Puri can experience high demand around 31 December and 1 January. Booking ahead gives you more choice in location and room category.</li>
+        <li><strong>Plan temple visits carefully:</strong> Check the latest darshan timings, entry arrangements and crowd advisories before heading out.</li>
+        <li><strong>Keep travel time flexible:</strong> Popular attractions and roads may be busier than usual during the holiday period.</li>
+        <li><strong>Choose your beach activities wisely:</strong> Follow lifeguard instructions and use designated safe areas, especially when travelling with children.</li>
+        <li><strong>Balance sightseeing with downtime:</strong> Avoid trying to cover every attraction in one day. Leave room for relaxed meals, beach walks and rest.</li>
+      </ul>
+
+      <h2>Where to Stay in Puri for a New Year Holiday?</h2>
+      <p>Your choice of accommodation can shape the overall experience of your holiday. When comparing <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">hotels in Puri</a>, consider how close the property is to the beach and major attractions, the room category, dining facilities, parking and the comfort of travelling with family.</p>
+      <p>A convenient location can make it easier to plan temple visits, explore the coastline and return for a break between sightseeing trips.</p>
+      <p><a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">Victoria Grand, Puri</a>, is an upcoming hospitality destination designed around a comfortable stay in the city. Located approximately 500 metres from Puri Beach and 1 km from Shree Jagannath Temple, the property will feature 36 luxury rooms, a multi-cuisine restaurant, a swimming pool and banquet facilities.</p>
+      <p>As the property prepares to welcome guests, it aims to offer a convenient base for visitors exploring Puri's beaches, temples and cultural attractions.</p>
+
+      <h2>Welcome the New Year with a Puri Holiday</h2>
+      <p>A New Year trip to Puri can be as lively or as peaceful as you want it to be. You can seek blessings at Shree Jagannath Temple, enjoy winter mornings by the sea, discover Odisha's artistic heritage, or take a day trip to Konark and Chilika.</p>
+      <p>The best part is that these experiences do not have to fit into a single celebration. They give you several ways to spend the holiday and begin the year with time for family, travel and discovery.</p>
+      <p>If you are planning a <a href="https://www.hotelvictoriagrand.com/contact" class="text-ochre hover:underline font-semibold" target="_blank" rel="noopener noreferrer">New Year vacation in Puri, Odisha</a>, start with a comfortable stay, keep your itinerary flexible, and leave enough time to enjoy the city at your own pace.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-section space-y-4">
+        <p><strong>1. Is Puri a good place to celebrate New Year with family?</strong><br/>
+        Yes. Puri offers a mix of beach experiences, temple visits, local food and nearby sightseeing options, making it suitable for a family holiday.</p>
+
+        <p><strong>2. What are the best places to visit in Puri during New Year?</strong><br/>
+        Some popular choices include Shree Jagannath Temple, Puri Beach, Golden Beach, Swargadwar and Gundicha Temple. You can also explore Konark, Raghurajpur and Satapada if you have additional time.</p>
+
+        <p><strong>3. What is the best time to visit Puri for a New Year vacation?</strong><br/>
+        Late December and early January are popular because of the pleasant winter weather. However, this is also a busy travel period, so it is advisable to book accommodation and plan sightseeing in advance.</p>
+      </div>
+    `,
+  },
   "raghurajpur-heritage-village-pattachitra-art-gotipua-dance-artisan-workshops": {
     title:
       "Raghurajpur Heritage Village: A Complete Travel Guide to Pattachitra Art, Gotipua Dance & Artisan Workshops",
